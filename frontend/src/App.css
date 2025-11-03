@@ -1,0 +1,13 @@
+/* Basic styles for the application */
+.app {
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Add more styles as needed */ 
